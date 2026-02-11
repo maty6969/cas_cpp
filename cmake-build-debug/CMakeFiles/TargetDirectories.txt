@@ -1,0 +1,3 @@
+C:/Users/matej/skola/PROGRAMOVANI/treatak-cplusplus/cas_cviceni/cmake-build-debug/CMakeFiles/cas_cviceni.dir
+C:/Users/matej/skola/PROGRAMOVANI/treatak-cplusplus/cas_cviceni/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/matej/skola/PROGRAMOVANI/treatak-cplusplus/cas_cviceni/cmake-build-debug/CMakeFiles/rebuild_cache.dir
